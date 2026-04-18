@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <center>
+        <h1><b><span style="font-size: larger;">Student Registration Form</span></b></h1>
+    </center>
+    <br><br>
+    <form>
+        <label for="rl">Roll no:</label>
+        <input type="number" name="" id="rl" placeholder="select Roll number"><br><br>
+        <label for="name">Student name:</label>
+        <input type="text" name="" id="name" placeholder=" Enter First name">
+        - <input type="text" name="" id=" name" placeholder="Enter last name"><br><br>
+
+        <label for="fn">Father name:</label>
+        <input type="text" name="Father name" id="fn" placeholder="Enter Father name"><br><br>
+
+
+        <label for="Db">Date of birth:</label>
+        <input type="date" name="Date of birth" id="Db"> <i>(DD-MM-YYYY)</i>
+        <br><br>
+
+
+        <label for="mn">Mobile no :</label>
+        <select name="" id="">
+            <option value="">+880</option>
+            <option value="">+760</option>
+            <option value="">+380</option>
+            <option value="">+480</option>
+        </select>
+        <input type="tel" name="Mobile number" id="mn" placeholder="Enter Mobile number">
+        <br><br>
+
+
+        <label for="em">Email Id :</label>
+        <input type="email" name="Email Id" id="em" placeholder="Enter Email Address ">
+        <br><br> <label for="pass">Password:</label>
+        <input type="password" name="Password" id="pass" placeholder="Enter password">
+        <br><br> <label for="gn">Gender</label>
+        <input type="radio" name="Gender" id="gn"> Male
+        <input type="radio" name="Gender" id="gn"> Female
+        <br><br>
+
+
+        <label for="radio">Department:</label> <input type="radio" value="">CSE
+        <input type="radio" value="">IT<input type="radio" value="">EEE
+        <input type="radio" value="">Civil
+
+        <br><br> <label for="c"> course:</label>
+        <select name="" id="">
+            <option value="">Cse</option>
+            <option value="">EEE</option>
+            <option value="">IT</option>
+            <option value="">Civil</option>
+        </select><br><br>
+
+        <label for="sp">student photo :</label>
+        <input type="file" name="" id="sp"> <br><br>
+
+        <label for="ci">city:</label>
+        <input type="text" name="" id="ci">
+        <br><br>
+
+        <label for="ad">Address:</label><br>
+        <textarea name="" id="ad" cols="30" rows="10" placeholder=" Enter your Address"></textarea>
+
+        <div style="display: flex; gap: spx;">
+            <input type="number" name="" id="" placeholder="day" min="1" max="31"> 
+            <input type="number" name="" id="" placeholder="month" min="1" max="12"> 
+            <input type="number" name="" id="" placeholder="year" min="1900" max="2027">
+        </div>
+<input type="submit" value=" submit">
+    </form>
+</body>
+
+</html>
